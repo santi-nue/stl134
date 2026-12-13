@@ -1,12 +1,12 @@
 apply plugin: 'com.android.application'
 
 android {
-    compileSdkVersion 33
-    buildToolsVersion "33.0.0"
+    compileSdkVersion 35
+    
     defaultConfig {
         applicationId "net.liveforcode.multicasttester"
         minSdkVersion 28
-        targetSdkVersion 33
+        targetSdkVersion 35
         versionCode 6
         versionName '1.6'
     }
